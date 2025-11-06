@@ -1,2 +1,8 @@
 // For information on how to create your own theme, please see:
 // http://ionicframework.com/docs/theming/
+
+:root{
+	--ion-color-primary: #4CAF50;
+	--ion-color-primary-contrast: #ffffff;
+	--ion-border-radius: 12px;
+}

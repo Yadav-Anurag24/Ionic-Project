@@ -7,23 +7,28 @@ export const routes: Routes = [
     component: TabsPage,
     children: [
       {
-        path: 'tab1',
-        loadComponent: () =>
-          import('../tab1/tab1.page').then((m) => m.Tab1Page),
+        path: 'dashboard',
+        loadComponent: () => import('../pages/dashboard/dashboard.page').then((m) => m.DashboardPage),
       },
       {
-        path: 'tab2',
-        loadComponent: () =>
-          import('../tab2/tab2.page').then((m) => m.Tab2Page),
+        path: 'workouts',
+        loadComponent: () => import('../pages/workouts/workouts.page').then((m) => m.WorkoutsPage),
       },
       {
-        path: 'tab3',
-        loadComponent: () =>
-          import('../tab3/tab3.page').then((m) => m.Tab3Page),
+        path: 'workouts/timer/:id',
+        loadComponent: () => import('../pages/workouts/timer.page').then((m) => m.WorkoutTimerPage),
+      },
+      {
+        path: 'diet',
+        loadComponent: () => import('../pages/diet/diet.page').then((m) => m.DietPage),
+      },
+      {
+        path: 'settings',
+        loadComponent: () => import('../pages/settings/settings.page').then((m) => m.SettingsPage),
       },
       {
         path: '',
-        redirectTo: '/tabs/tab1',
+        redirectTo: '/tabs/dashboard',
         pathMatch: 'full',
       },
     ],

@@ -1,0 +1,21 @@
+<ion-content class="signup-page" fullscreen>
+  <div class="hero">
+    <h2>Create account</h2>
+    <p>Join FitTrack Pro</p>
+  </div>
+
+  <form (ngSubmit)="submit()" class="form">
+    <ion-item>
+      <ion-label position="floating">Email</ion-label>
+      <ion-input [(ngModel)]="email" name="email" type="email"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Password</ion-label>
+      <ion-input [(ngModel)]="password" name="password" type="password"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" class="primary-btn" (click)="submit()">Sign up</ion-button>
+    <ion-button fill="clear" expand="block" routerLink="/login">Already have an account?</ion-button>
+  </form>
+</ion-content>

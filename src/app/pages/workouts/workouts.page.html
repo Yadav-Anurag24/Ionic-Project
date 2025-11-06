@@ -1,0 +1,17 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Workouts</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="workouts">
+  <ion-list>
+    <ion-item *ngFor="let w of store.workouts()">
+      <ion-label>
+        <h3>{{w.title}}</h3>
+        <p>{{w.category}} • {{w.duration}} min • {{w.calories}} kcal</p>
+      </ion-label>
+      <ion-button slot="end" (click)="start(w.id)">Start Workout</ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>

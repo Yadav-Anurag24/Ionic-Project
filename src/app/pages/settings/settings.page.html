@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Settings</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="settings">
+  <ion-item>
+    <ion-label position="stacked">Name</ion-label>
+    <ion-input [(ngModel)]="editable.name"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">Age</ion-label>
+    <ion-input type="number" [(ngModel)]="editable.age"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>Dark Mode</ion-label>
+    <ion-toggle slot="end" (ionChange)="toggleDark()"></ion-toggle>
+  </ion-item>
+
+  <ion-button expand="block" (click)="save()">Save Profile</ion-button>
+  <ion-button expand="block" color="medium" (click)="auth.logout()">Sign out</ion-button>
+</ion-content>

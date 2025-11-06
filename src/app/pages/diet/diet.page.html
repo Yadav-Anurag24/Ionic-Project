@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Diet Plan</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="diet">
+  <div class="planner">
+    <h3>Today's Meals</h3>
+    <ion-list>
+      <ion-item *ngFor="let m of store.meals()['today'] || []">
+        <ion-label>
+          <h3>{{m.name}}</h3>
+          <p>{{m.calories}} kcal</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+
+    <div class="add">
+      <ion-input placeholder="Food name" [(ngModel)]="name"></ion-input>
+      <ion-input placeholder="Calories" type="number" [(ngModel)]="calories"></ion-input>
+      <ion-button (click)="addMeal('today')">Add Meal</ion-button>
+    </div>
+  </div>
+  
+  <section class="calculator">
+    <h4>Calorie Calculator</h4>
+    <p>Basic estimate based on meals above</p>
+  <div class="estimate">Total: {{ totalToday }} kcal</div>
+  </section>
+</ion-content>

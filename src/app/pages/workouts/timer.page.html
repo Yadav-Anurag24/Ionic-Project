@@ -1,0 +1,17 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Workout Timer</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="timer">
+  <div class="count">
+    <h2>{{ formattedElapsed }}</h2>
+    <ion-progress-bar [value]="progress"></ion-progress-bar>
+  </div>
+
+  <div class="controls">
+    <ion-button expand="block" (click)="toggle()">{{ running ? 'Pause' : 'Start' }}</ion-button>
+    <ion-button expand="block" color="danger" (click)="stop()">Stop</ion-button>
+  </div>
+</ion-content>

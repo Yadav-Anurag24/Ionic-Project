@@ -1,0 +1,8 @@
+.dashboard{ padding:16px; }
+.summary{ display:flex; gap:12px; justify-content:space-between; margin-bottom:18px }
+.summary .card{ flex:1; background:linear-gradient(135deg, rgba(76,175,80,0.06), rgba(76,175,80,0.02)); padding:14px; border-radius:12px; text-align:center }
+.summary .value{ font-size:20px; font-weight:700; margin-top:8px }
+.progress h4{ margin:6px 0 }
+.week-row{ display:flex; gap:12px; align-items:center; margin-bottom:8px }
+.week-row .day{ width:64px; font-weight:600 }
+.quick{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px }

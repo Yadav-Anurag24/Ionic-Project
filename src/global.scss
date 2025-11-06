@@ -35,3 +35,12 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+body{
+	background: linear-gradient(180deg, #ffffff, #f6fff6);
+	font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, 'Segoe UI', sans-serif;
+}
+
+.dark body{
+	background: linear-gradient(180deg, #041014, #042018);
+}

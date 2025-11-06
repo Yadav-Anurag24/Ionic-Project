@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Dashboard</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="dashboard">
+  <section class="summary">
+    <div class="card">
+      <h3>Steps</h3>
+      <div class="value">{{stats.steps}}</div>
+    </div>
+    <div class="card">
+      <h3>Calories</h3>
+      <div class="value">{{stats.calories}}</div>
+    </div>
+    <div class="card">
+      <h3>Active</h3>
+      <div class="value">{{stats.activeMinutes}}m</div>
+    </div>
+  </section>
+
+  <section class="progress">
+    <h4>Weekly Progress</h4>
+    <div *ngFor="let d of [1,2,3,4,5,6,7]" class="week-row">
+      <div class="day">Day {{d}}</div>
+      <ion-progress-bar value="{{0.2 + (d/10)}}"></ion-progress-bar>
+    </div>
+  </section>
+
+  <section class="quick">
+    <ft-quick-card title="Workouts" icon="barbell" link="/tabs/workouts">Start a workout</ft-quick-card>
+    <ft-quick-card title="Diet Plan" icon="restaurant" link="/tabs/diet">Plan meals</ft-quick-card>
+    <ft-quick-card title="Settings" icon="settings" link="/tabs/settings">Edit profile</ft-quick-card>
+  </section>
+</ion-content>
